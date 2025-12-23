@@ -1,0 +1,2315 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EL FAHD CAR ACCESSORIES - إكسسوارات السيارات</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        :root {
+            --primary: #0d3b66;
+            --secondary: #f4a261;
+            --light: #f8f9fa;
+            --dark: #212529;
+            --gray: #6c757d;
+            --success: #28a745;
+            --warning: #ffc107;
+            --info: #17a2b8;
+        }
+        
+        body {
+            background-color: #f5f5f5;
+            color: var(--dark);
+            line-height: 1.6;
+        }
+        
+        .container {
+            width: 90%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 15px;
+        }
+        
+        header {
+            background-color: var(--primary);
+            color: white;
+            padding: 1rem 0;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+        
+        .header-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+        
+        .header-logo {
+            display: flex;
+            flex-direction: column;
+            align-items: flex-start;
+            justify-content: center;
+        }
+        
+        .fahd-title {
+            font-size: 2rem;
+            font-weight: 900;
+            color: white;
+            letter-spacing: 2px;
+            line-height: 1;
+            margin-bottom: 5px;
+        }
+        
+        .fahd-subtitle {
+            font-size: 1.1rem;
+            font-weight: 500;
+            color: var(--secondary);
+            letter-spacing: 1px;
+        }
+        
+        nav ul {
+            display: flex;
+            list-style: none;
+            gap: 1.5rem;
+        }
+        
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-weight: 500;
+            transition: color 0.3s;
+        }
+        
+        nav a:hover {
+            color: var(--secondary);
+        }
+        
+        .cart-icon {
+            position: relative;
+            cursor: pointer;
+        }
+        
+        .cart-count {
+            position: absolute;
+            top: -8px;
+            left: -8px;
+            background-color: var(--secondary);
+            color: white;
+            border-radius: 50%;
+            width: 20px;
+            height: 20px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 0.8rem;
+            font-weight: bold;
+        }
+        
+        .hero {
+            background: linear-gradient(rgba(13, 59, 102, 0.8), rgba(13, 59, 102, 0.9)), url('https://images.unsplash.com/photo-1533473359331-0135ef1b58bf?ixlib=rb-4.0.3&auto=format&fit=crop&w=1350&q=80');
+            background-size: cover;
+            background-position: center;
+            color: white;
+            padding: 5rem 0;
+            text-align: center;
+            margin-bottom: 3rem;
+        }
+        
+        .hero h1 {
+            font-size: 2.8rem;
+            margin-bottom: 1rem;
+            font-weight: 800;
+            letter-spacing: 1px;
+        }
+        
+        .hero h1 span {
+            color: var(--secondary);
+        }
+        
+        .hero p {
+            font-size: 1.2rem;
+            max-width: 700px;
+            margin: 0 auto 2rem;
+            opacity: 0.9;
+        }
+        
+        .brands-section {
+            padding: 3rem 0;
+            background-color: white;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+            margin-bottom: 3rem;
+        }
+        
+        .section-title {
+            text-align: center;
+            margin-bottom: 2.5rem;
+            color: var(--primary);
+            position: relative;
+            padding-bottom: 15px;
+        }
+        
+        .section-title:after {
+            content: '';
+            position: absolute;
+            width: 80px;
+            height: 3px;
+            background-color: var(--secondary);
+            bottom: 0;
+            left: 50%;
+            transform: translateX(-50%);
+        }
+        
+        .brands-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+            gap: 1.5rem;
+        }
+        
+        .brand-card {
+            background-color: var(--light);
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.08);
+            transition: all 0.3s ease;
+            cursor: pointer;
+        }
+        
+        .brand-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 16px rgba(0, 0, 0, 0.12);
+        }
+        
+        .brand-logo {
+            height: 120px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background-color: white;
+            padding: 20px;
+        }
+        
+        .brand-logo img {
+            max-width: 100%;
+            max-height: 80px;
+            object-fit: contain;
+            transition: transform 0.3s;
+        }
+        
+        .brand-card:hover .brand-logo img {
+            transform: scale(1.05);
+        }
+        
+        .brand-name {
+            padding: 15px;
+            text-align: center;
+            background-color: var(--primary);
+            color: white;
+            font-weight: 600;
+        }
+        
+        .brand-page {
+            display: none;
+            padding: 2rem 0;
+        }
+        
+        .brand-header {
+            background-color: white;
+            border-radius: 10px;
+            padding: 2rem;
+            margin-bottom: 2rem;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+            display: flex;
+            align-items: center;
+            gap: 2rem;
+        }
+        
+        .brand-header-logo {
+            max-height: 100px;
+            max-width: 200px;
+        }
+        
+        .brand-products {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+            gap: 1.5rem;
+        }
+        
+        .product-card {
+            background-color: white;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.08);
+            transition: all 0.3s ease;
+        }
+        
+        .product-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 16px rgba(0, 0, 0, 0.12);
+        }
+        
+        .product-img {
+            height: 200px;
+            background-color: #f8f9fa;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+        }
+        
+        .product-img img {
+            max-width: 100%;
+            max-height: 160px;
+            object-fit: contain;
+            transition: transform 0.3s;
+        }
+        
+        .product-card:hover .product-img img {
+            transform: scale(1.05);
+        }
+        
+        .product-info {
+            padding: 1.5rem;
+        }
+        
+        .product-title {
+            font-weight: 600;
+            margin-bottom: 0.5rem;
+            color: var(--primary);
+        }
+        
+        .product-description {
+            color: var(--gray);
+            font-size: 0.9rem;
+            margin-bottom: 0.8rem;
+            line-height: 1.4;
+        }
+        
+        .product-price {
+            color: var(--secondary);
+            font-weight: bold;
+            font-size: 1.2rem;
+            margin-bottom: 1rem;
+        }
+        
+        .btn {
+            display: inline-block;
+            background-color: var(--secondary);
+            color: white;
+            padding: 0.7rem 1.5rem;
+            border-radius: 4px;
+            text-decoration: none;
+            font-weight: 600;
+            border: none;
+            cursor: pointer;
+            transition: all 0.3s;
+        }
+        
+        .btn:hover {
+            background-color: var(--primary);
+            color: white;
+        }
+        
+        .whatsapp-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            background-color: #25D366;
+            color: white;
+            padding: 0.7rem 1.5rem;
+            border-radius: 4px;
+            text-decoration: none;
+            font-weight: 600;
+            border: none;
+            cursor: pointer;
+            transition: all 0.3s;
+        }
+        
+        .whatsapp-btn:hover {
+            background-color: #128C7E;
+            transform: translateY(-2px);
+        }
+        
+        .back-to-brands {
+            margin-bottom: 1.5rem;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            color: var(--primary);
+            text-decoration: none;
+            font-weight: 600;
+        }
+        
+        .back-to-brands:hover {
+            color: var(--secondary);
+        }
+        
+        .cart-sidebar {
+            position: fixed;
+            top: 0;
+            left: -400px;
+            width: 350px;
+            height: 100%;
+            background-color: white;
+            box-shadow: -5px 0 15px rgba(0, 0, 0, 0.1);
+            z-index: 1100;
+            transition: left 0.3s ease;
+            overflow-y: auto;
+            padding: 20px;
+        }
+        
+        .cart-sidebar.active {
+            left: 0;
+        }
+        
+        .cart-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 20px;
+            padding-bottom: 15px;
+            border-bottom: 1px solid #eee;
+        }
+        
+        .cart-items {
+            margin-bottom: 20px;
+        }
+        
+        .cart-item {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 10px 0;
+            border-bottom: 1px solid #f0f0f0;
+        }
+        
+        .cart-item-info h4 {
+            margin-bottom: 5px;
+            font-size: 0.9rem;
+        }
+        
+        .cart-item-price {
+            color: var(--secondary);
+            font-weight: bold;
+        }
+        
+        .cart-item-remove {
+            color: #dc3545;
+            background: none;
+            border: none;
+            cursor: pointer;
+            font-size: 1.2rem;
+        }
+        
+        .cart-total {
+            font-size: 1.2rem;
+            font-weight: bold;
+            color: var(--primary);
+            margin-top: 20px;
+            padding-top: 20px;
+            border-top: 2px solid #eee;
+        }
+        
+        .cart-overlay {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0, 0, 0, 0.5);
+            z-index: 1099;
+            display: none;
+        }
+        
+        .cart-overlay.active {
+            display: block;
+        }
+        
+        .payment-methods-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin-top: 2rem;
+        }
+        
+        .payment-card {
+            background-color: white;
+            border-radius: 10px;
+            padding: 2rem;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+            border: 2px solid transparent;
+            transition: all 0.3s;
+        }
+        
+        .payment-card:hover {
+            border-color: var(--secondary);
+            transform: translateY(-5px);
+        }
+        
+        .payment-card h3 {
+            color: var(--primary);
+            margin-bottom: 1rem;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        
+        .payment-card i {
+            font-size: 2rem;
+            color: var(--secondary);
+        }
+        
+        .payment-details-box {
+            background-color: var(--light);
+            padding: 1.2rem;
+            border-radius: 8px;
+            margin-top: 1rem;
+            border-left: 4px solid var(--secondary);
+        }
+        
+        .checkout-page {
+            display: none;
+            padding: 2rem 0;
+        }
+        
+        .checkout-container {
+            background-color: white;
+            border-radius: 10px;
+            padding: 2rem;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+        }
+        
+        .order-summary {
+            background-color: var(--light);
+            padding: 1.5rem;
+            border-radius: 8px;
+            margin-bottom: 2rem;
+        }
+        
+        .order-summary h3 {
+            margin-bottom: 1rem;
+            color: var(--primary);
+        }
+        
+        .summary-item {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 10px;
+        }
+        
+        .summary-total {
+            font-weight: bold;
+            font-size: 1.2rem;
+            color: var(--primary);
+            border-top: 2px solid #ddd;
+            padding-top: 10px;
+            margin-top: 10px;
+        }
+        
+        .form-group {
+            margin-bottom: 1.5rem;
+        }
+        
+        .form-group label {
+            display: block;
+            margin-bottom: 0.5rem;
+            font-weight: 600;
+            color: var(--primary);
+        }
+        
+        .form-group input,
+        .form-group select,
+        .form-group textarea {
+            width: 100%;
+            padding: 0.8rem;
+            border: 1px solid #ddd;
+            border-radius: 4px;
+            font-size: 1rem;
+        }
+        
+        .payment-methods-list {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 1rem;
+            margin-top: 1rem;
+        }
+        
+        .payment-method-card {
+            padding: 1.5rem;
+            border: 2px solid #ddd;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: all 0.3s;
+            text-align: center;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+        
+        .payment-method-card:hover {
+            border-color: var(--secondary);
+        }
+        
+        .payment-method-card.selected {
+            border-color: var(--secondary);
+            background-color: rgba(244, 162, 97, 0.1);
+        }
+        
+        .payment-method-card i {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+            color: var(--primary);
+        }
+        
+        .payment-method-card h4 {
+            margin-bottom: 0.5rem;
+            color: var(--primary);
+        }
+        
+        .checkout-btn {
+            display: block;
+            width: 100%;
+            padding: 1rem;
+            background-color: var(--success);
+            color: white;
+            border: none;
+            border-radius: 8px;
+            font-size: 1.2rem;
+            font-weight: bold;
+            cursor: pointer;
+            margin-top: 2rem;
+            transition: background-color 0.3s;
+        }
+        
+        .checkout-btn:hover {
+            background-color: #218838;
+        }
+        
+        .simple-notification {
+            position: fixed;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            background-color: white;
+            width: 90%;
+            max-width: 400px;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+            z-index: 2000;
+            display: none;
+            overflow: hidden;
+            text-align: center;
+        }
+        
+        .simple-notification.active {
+            display: block;
+        }
+        
+        .notification-header {
+            background: linear-gradient(135deg, var(--primary), #1e5a9e);
+            color: white;
+            padding: 2rem;
+        }
+        
+        .notification-header i {
+            font-size: 4rem;
+            margin-bottom: 1rem;
+            color: var(--secondary);
+        }
+        
+        .notification-body {
+            padding: 2rem;
+        }
+        
+        .notification-footer {
+            padding: 1.5rem;
+            background-color: #f8f9fa;
+            display: flex;
+            gap: 1rem;
+            justify-content: center;
+        }
+        
+        .notification-overlay {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0, 0, 0, 0.7);
+            z-index: 1999;
+            display: none;
+        }
+        
+        .notification-overlay.active {
+            display: block;
+        }
+        
+        .orders-btn {
+            position: fixed;
+            bottom: 100px;
+            left: 30px;
+            background-color: var(--info);
+            color: white;
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.2rem;
+            cursor: pointer;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+            transition: all 0.3s;
+            z-index: 998;
+        }
+        
+        .orders-btn:hover {
+            background-color: #138496;
+            transform: scale(1.1);
+        }
+        
+        footer {
+            background-color: var(--dark);
+            color: white;
+            padding: 3rem 0 1.5rem;
+            margin-top: 3rem;
+        }
+        
+        .footer-content {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+            margin-bottom: 2rem;
+        }
+        
+        .copyright {
+            text-align: center;
+            padding-top: 1.5rem;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            color: #aaa;
+            font-size: 0.9rem;
+        }
+        
+        .whatsapp-float {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            background-color: #25D366;
+            color: white;
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 2rem;
+            cursor: pointer;
+            box-shadow: 0 4px 12px rgba(37, 211, 102, 0.3);
+            transition: all 0.3s;
+            z-index: 999;
+            text-decoration: none;
+        }
+        
+        .back-to-top {
+            position: fixed;
+            bottom: 30px;
+            left: 30px;
+            background-color: var(--secondary);
+            color: white;
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.2rem;
+            cursor: pointer;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+            transition: all 0.3s;
+            z-index: 999;
+        }
+        
+        @media (max-width: 768px) {
+            .header-content {
+                flex-direction: column;
+                gap: 1rem;
+            }
+            
+            .cart-sidebar {
+                width: 100%;
+                left: -100%;
+            }
+            
+            .payment-methods-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .payment-methods-list {
+                grid-template-columns: 1fr;
+            }
+            
+            .orders-btn {
+                bottom: 90px;
+                left: 20px;
+            }
+        }
+        
+        .price-category {
+            display: inline-block;
+            background-color: #e9ecef;
+            padding: 3px 8px;
+            border-radius: 4px;
+            font-size: 0.8rem;
+            margin-right: 5px;
+            color: var(--primary);
+            font-weight: 500;
+        }
+        
+        .price-category.low {
+            background-color: #d4edda;
+            color: #155724;
+        }
+        
+        .price-category.medium {
+            background-color: #fff3cd;
+            color: #856404;
+        }
+        
+        .price-category.high {
+            background-color: #f8d7da;
+            color: #721c24;
+        }
+        
+        .orders-page {
+            display: none;
+            padding: 2rem 0;
+        }
+        
+        .orders-container {
+            background-color: white;
+            border-radius: 10px;
+            padding: 2rem;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+        }
+        
+        .store-info {
+            background-color: white;
+            padding: 3rem;
+            border-radius: 10px;
+            margin-bottom: 3rem;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+        }
+        
+        .store-info h2 {
+            color: var(--primary);
+            margin-bottom: 1rem;
+            text-align: center;
+        }
+        
+        .store-info p {
+            text-align: center;
+            margin-bottom: 2rem;
+            font-size: 1.1rem;
+        }
+        
+        .info-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+            margin-top: 2rem;
+        }
+        
+        .info-card {
+            text-align: center;
+            padding: 2rem;
+            background-color: var(--light);
+            border-radius: 10px;
+            transition: all 0.3s;
+        }
+        
+        .info-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+        }
+        
+        .info-card i {
+            font-size: 2.5rem;
+            color: var(--secondary);
+            margin-bottom: 1rem;
+        }
+        
+        .info-card h3 {
+            color: var(--primary);
+            margin-bottom: 0.5rem;
+        }
+        
+        .copy-btn {
+            background-color: var(--primary);
+            color: white;
+            border: none;
+            padding: 8px 15px;
+            border-radius: 4px;
+            cursor: pointer;
+            margin-top: 10px;
+            display: inline-block;
+        }
+        
+        .copy-btn:hover {
+            background-color: var(--secondary);
+        }
+        
+        .orders-management {
+            text-align: center;
+            margin-top: 2rem;
+            padding: 2rem;
+            background-color: white;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+        }
+        
+        .management-buttons {
+            display: flex;
+            gap: 1rem;
+            justify-content: center;
+            margin-top: 1.5rem;
+            flex-wrap: wrap;
+        }
+        
+        .excel-btn {
+            background-color: #28a745;
+            color: white;
+        }
+        
+        .excel-btn:hover {
+            background-color: #218838;
+        }
+        
+        .email-btn {
+            background-color: #007bff;
+            color: white;
+        }
+        
+        .email-btn:hover {
+            background-color: #0069d9;
+        }
+        
+        .admin-section {
+            display: none;
+        }
+        
+        .admin-panel {
+            background-color: white;
+            padding: 2rem;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+            margin-bottom: 2rem;
+        }
+        
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 1.5rem;
+            margin-top: 2rem;
+        }
+        
+        .stat-card {
+            background-color: var(--light);
+            padding: 1.5rem;
+            border-radius: 10px;
+            text-align: center;
+            border-right: 5px solid var(--secondary);
+        }
+        
+        .stat-card h3 {
+            color: var(--primary);
+            margin-bottom: 0.5rem;
+        }
+        
+        .stat-card .number {
+            font-size: 2rem;
+            font-weight: bold;
+            color: var(--secondary);
+        }
+        
+        .no-products {
+            text-align: center;
+            padding: 3rem;
+            background-color: white;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+            color: var(--gray);
+        }
+        
+        .no-products i {
+            font-size: 3rem;
+            color: var(--gray);
+            margin-bottom: 1rem;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container header-content">
+            <div class="logo">
+                <div class="header-logo">
+                    <div class="fahd-title">EL FAHD</div>
+                    <div class="fahd-subtitle">CAR ACCESSORIES</div>
+                </div>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="#" id="home-link">الرئيسية</a></li>
+                    <li><a href="#brands">الماركات</a></li>
+                    <li><a href="#payment">طرق الدفع</a></li>
+                    <li><a href="#" id="admin-link">لوحة التحكم</a></li>
+                    <li class="cart-icon" id="cart-icon">
+                        <i class="fas fa-shopping-cart fa-lg"></i>
+                        <span class="cart-count" id="cart-count">0</span>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <div class="cart-overlay" id="cart-overlay"></div>
+    <div class="cart-sidebar" id="cart-sidebar">
+        <div class="cart-header">
+            <h2><i class="fas fa-shopping-cart"></i> سلة التسوق</h2>
+            <button id="close-cart" style="background: none; border: none; font-size: 1.5rem; cursor: pointer;">×</button>
+        </div>
+        <div class="cart-items" id="cart-items"></div>
+        <div class="cart-total">
+            الإجمالي: <span id="cart-total">0</span> ج.م
+        </div>
+        <button class="btn" id="checkout-btn" style="width: 100%; margin-top: 20px;">إتمام الشراء</button>
+        <button class="btn" id="clear-cart" style="width: 100%; margin-top: 10px; background-color: #dc3545;">تفريغ السلة</button>
+    </div>
+
+    <section class="hero">
+        <div class="container">
+            <h1><span>EL FAHD</span> CAR ACCESSORIES</h1>
+            <p>أكبر تشكيلة إكسسوارات سيارات أصلية لجميع الماركات العالمية بأفضل الأسعار والجودة العالية</p>
+            <a href="#brands" class="btn" style="font-size: 1.1rem;">استعرض الماركات <i class="fas fa-chevron-left"></i></a>
+        </div>
+    </section>
+
+    <main class="container" id="main-content">
+        <section class="store-info">
+            <h2>مرحباً بكم في EL FAHD CAR ACCESSORIES</h2>
+            <p>متجرنا يقدم تشكيلة واسعة من إكسسوارات السيارات الأصلية لجميع الماركات العالمية. نحن نتميز بجودة المنتجات وأسعارنا التنافسية وخدمة العملاء المتميزة.</p>
+            
+            <div class="info-grid">
+                <div class="info-card">
+                    <i class="fas fa-shield-alt"></i>
+                    <h3>منتجات أصلية</h3>
+                    <p>جميع منتجاتنا أصلية وذات جودة عالية</p>
+                </div>
+                <div class="info-card">
+                    <i class="fas fa-tags"></i>
+                    <h3>أسعار تنافسية</h3>
+                    <p>أفضل الأسعار بالجنيه المصري</p>
+                </div>
+                <div class="info-card">
+                    <i class="fas fa-shipping-fast"></i>
+                    <h3>توصيل سريع</h3>
+                    <p>توصيل لجميع أنحاء مصر</p>
+                </div>
+                <div class="info-card">
+                    <i class="fab fa-whatsapp"></i>
+                    <h3>دعم عبر واتساب</h3>
+                    <p>استفسر واطلب عبر واتساب</p>
+                </div>
+            </div>
+        </section>
+        
+        <section class="payment-section" id="payment">
+            <h2 class="section-title">طرق الدفع المتاحة</h2>
+            <p style="text-align: center; margin-bottom: 2rem;">نقدم لكم وسائل دفع آمنة وسهلة للحصول على منتجاتنا بكل راحة</p>
+            
+            <div class="payment-methods-grid">
+                <div class="payment-card">
+                    <h3><i class="fas fa-mobile-alt"></i> InstaPay</h3>
+                    <p>الدفع الفوري عبر تطبيق البنك</p>
+                    <div class="payment-details-box">
+                        <p><strong>الرابط:</strong> https://ipn.eg/S/fcx8271ush/instapay/4aIgg0</p>
+                        <button class="copy-btn" data-text="https://ipn.eg/S/fcx8271ush/instapay/4aIgg0">نسخ الرابط</button>
+                        <p><strong>كود المستلم:</strong> fcx8271ush@instapay</p>
+                        <button class="copy-btn" data-text="fcx8271ush@instapay">نسخ الكود</button>
+                    </div>
+                </div>
+                
+                <div class="payment-card">
+                    <h3><i class="fas fa-wallet"></i> We Cash</h3>
+                    <p>الدفع عبر محفظة وي كاش الإلكترونية</p>
+                    <div class="payment-details-box">
+                        <p><strong>رقم المحفظة:</strong> 01552742004</p>
+                        <button class="copy-btn" data-text="01552742004">نسخ الرقم</button>
+                        <p><strong>الاسم:</strong> EL FAHD CAR ACCESSORIES</p>
+                    </div>
+                </div>
+                
+                <div class="payment-card">
+                    <h3><i class="fas fa-truck"></i> الدفع عند الاستلام</h3>
+                    <p>ادفع عند استلام المنتج في يدك</p>
+                    <div class="payment-details-box">
+                        <p><strong>متاح في:</strong> القاهرة الكبرى والجيزة</p>
+                        <p><strong>رسوم التوصيل:</strong> تبدأ من 30 ج.م</p>
+                        <p><strong>الحد الأدنى للطلب:</strong> 500 ج.م</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <section class="brands-section" id="brands">
+            <h2 class="section-title">إكسسوارات حسب الماركة</h2>
+            <div class="brands-grid" id="brands-container">
+                <!-- سيتم إنشاء الماركات ديناميكياً بالجافاسكريبت -->
+            </div>
+        </section>
+        
+        <div id="brand-pages-container">
+            <!-- سيتم إنشاء صفحات الماركات ديناميكياً بالجافاسكريبت -->
+        </div>
+        
+        <div id="checkout-container" class="checkout-page"></div>
+        
+        <div id="orders-container" class="orders-page"></div>
+        
+        <section class="orders-management" id="orders-management">
+            <h2 class="section-title">إدارة الطلبات</h2>
+            <p>يمكنك هنا متابعة جميع الطلبات وتحديث حالاتها</p>
+            <div class="management-buttons">
+                <button class="btn excel-btn" id="export-google-sheets">
+                    <i class="fas fa-cloud-upload-alt"></i> تصدير الطلبات لـ Google Sheets
+                </button>
+            </div>
+        </section>
+        
+        <section class="admin-section" id="admin-section">
+            <div class="admin-panel">
+                <h2 class="section-title">لوحة تحكم المسؤول</h2>
+                
+                <div class="stats-grid">
+                    <div class="stat-card">
+                        <h3>إجمالي الطلبات</h3>
+                        <div class="number" id="total-orders">0</div>
+                    </div>
+                    <div class="stat-card">
+                        <h3>طلبات اليوم</h3>
+                        <div class="number" id="today-orders">0</div>
+                    </div>
+                    <div class="stat-card">
+                        <h3>إجمالي الإيرادات</h3>
+                        <div class="number" id="total-revenue">0 ج.م</div>
+                    </div>
+                    <div class="stat-card">
+                        <h3>متوسط الطلب</h3>
+                        <div class="number" id="avg-order">0 ج.م</div>
+                    </div>
+                </div>
+                
+                <div class="management-buttons" style="margin-top: 2rem;">
+                    <button class="btn excel-btn" id="update-all-orders">
+                        <i class="fas fa-sync-alt"></i> تحديث جميع الطلبات
+                    </button>
+                    <button class="btn" id="back-to-store">
+                        <i class="fas fa-store"></i> العودة للمتجر
+                    </button>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- نافذة إشعار بسيطة -->
+    <div class="notification-overlay" id="notification-overlay"></div>
+    <div class="simple-notification" id="simple-notification">
+        <div class="notification-header">
+            <i class="fas fa-check-circle"></i>
+            <h2>شكراً لتسوقك معنا!</h2>
+        </div>
+        <div class="notification-body">
+            <p id="notification-message">سيتم التواصل معك قريباً لتأكيد الطلب</p>
+        </div>
+        <div class="notification-footer">
+            <button class="btn" id="close-notification-btn" style="background-color: var(--secondary);">
+                <i class="fas fa-times"></i> إغلاق
+            </button>
+        </div>
+    </div>
+
+    <footer id="about">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h3>EL FAHD CAR ACCESSORIES</h3>
+                    <p>متجر EL FAHD متخصص في إكسسوارات السيارات لجميع الماركات العالمية. نقدم منتجات أصلية بجودة عالية وأسعار منافسة مع خدمة عملاء مميزة.</p>
+                    <a href="https://wa.me/201273953660" target="_blank" class="whatsapp-btn" style="margin-top: 15px;">
+                        <i class="fab fa-whatsapp"></i> تواصل معنا على واتساب
+                    </a>
+                </div>
+                <div class="footer-column">
+                    <h3>اتصل بنا</h3>
+                    <ul>
+                        <li><i class="fas fa-map-marker-alt"></i> القاهرة، مصر</li>
+                        <li><i class="fas fa-phone"></i> +20 127 395 3660</li>
+                        <li><i class="fab fa-whatsapp"></i> واتساب: 01273953660</li>
+                        <li><i class="fas fa-envelope"></i> info@elfahd-accessories.com</li>
+                        <li><i class="fas fa-store"></i> متجر EL FAHD CAR ACCESSORIES</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>جميع الحقوق محفوظة &copy; 2023 <strong>EL FAHD CAR ACCESSORIES</strong></p>
+                <p style="margin-top: 10px;">جميع الأسعار بالجنيه المصري (ج.م) - متجر EL FAHD يضمن الجودة والضمان</p>
+            </div>
+        </div>
+    </footer>
+
+    <a href="https://wa.me/201273953660" target="_blank" class="whatsapp-float">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <div class="orders-btn" id="orders-btn" title="متابعة طلباتي">
+        <i class="fas fa-clipboard-list"></i>
+    </div>
+
+    <div class="back-to-top" id="backToTop">
+        <i class="fas fa-chevron-up"></i>
+    </div>
+
+    <script>
+        // ╔════════════════════════════════════════════════════════════════════════════════════╗
+        // ║                        إعدادات Google Sheets API                                   ║
+        // ╚════════════════════════════════════════════════════════════════════════════════════╝
+        const GOOGLE_SHEET_URL = "https://script.google.com/macros/s/AKfycbzwCrt7bJqXpnBJj6ycCihuU7vagBKLTR5PrS0LwGL-Ntl2LjDzJMCmvPOtS0CT-28B5Q/exec";
+
+        // دالة إرسال الطلب إلى Google Sheets
+        function sendOrderToGoogleSheet(order) {
+            const orderData = {
+                orderId: order.id,
+                date: new Date(order.date).toLocaleString("ar-EG"),
+                name: order.customer.name,
+                phone: order.customer.phone,
+                email: order.customer.email || "",
+                governorate: order.customer.governorate,
+                address: order.customer.address,
+                products: order.items.map(i => `${i.name} (${i.brand})`).join(", "),
+                quantities: order.items.map(i => i.quantity).join(", "),
+                prices: order.items.map(i => i.price).join(", "),
+                subtotal: order.subtotal,
+                deliveryFee: order.deliveryFee,
+                total: order.total,
+                payment: getPaymentMethodName(order.paymentMethod),
+                notes: order.customer.notes || "",
+                status: 'قيد الانتظار'
+            };
+
+            fetch(GOOGLE_SHEET_URL, {
+                method: "POST",
+                body: JSON.stringify(orderData),
+                headers: {
+                    "Content-Type": "application/json"
+                }
+            })
+            .then(res => res.json())
+            .then(data => {
+                if (data.success) {
+                    console.log("✅ تم حفظ الطلب في Google Sheets");
+                } else {
+                    console.error("❌ خطأ في Google Sheets:", data.error);
+                }
+            })
+            .catch(err => {
+                console.error("❌ خطأ في الاتصال:", err);
+            });
+        }
+
+        // دالة تصدير جميع الطلبات إلى Google Sheets
+        function exportAllOrdersToGoogleSheets() {
+            if (orders.length === 0) {
+                showNotification('لا توجد طلبات للتصدير', 'error');
+                return;
+            }
+
+            showNotification('جاري تصدير الطلبات إلى Google Sheets...', 'info');
+            
+            let successCount = 0;
+            let errorCount = 0;
+            
+            orders.forEach((order) => {
+                const orderData = {
+                    orderId: order.id,
+                    date: new Date(order.date).toLocaleString("ar-EG"),
+                    name: order.customer.name,
+                    phone: order.customer.phone,
+                    email: order.customer.email || "",
+                    governorate: order.customer.governorate,
+                    address: order.customer.address,
+                    products: order.items.map(i => `${i.name} (${i.brand})`).join(", "),
+                    quantities: order.items.map(i => i.quantity).join(", "),
+                    prices: order.items.map(i => i.price).join(", "),
+                    subtotal: order.subtotal,
+                    deliveryFee: order.deliveryFee,
+                    total: order.total,
+                    payment: getPaymentMethodName(order.paymentMethod),
+                    notes: order.customer.notes || "",
+                    status: order.status === 'pending' ? 'قيد الانتظار' : 
+                            order.status === 'processing' ? 'قيد التجهيز' : 
+                            order.status === 'completed' ? 'مكتمل' : 'ملغي'
+                };
+
+                fetch(GOOGLE_SHEET_URL, {
+                    method: "POST",
+                    body: JSON.stringify(orderData),
+                    headers: {
+                        "Content-Type": "application/json"
+                    }
+                })
+                .then(res => res.json())
+                .then(data => {
+                    if (data.success) {
+                        successCount++;
+                    } else {
+                        errorCount++;
+                    }
+                    
+                    if (successCount + errorCount === orders.length) {
+                        showNotification(`✅ تم تصدير ${successCount} طلباً إلى Google Sheets`, 'success');
+                    }
+                })
+                .catch(err => {
+                    errorCount++;
+                    if (successCount + errorCount === orders.length) {
+                        showNotification(`✅ تم تصدير ${successCount} طلباً إلى Google Sheets`, 'success');
+                    }
+                });
+            });
+        }
+
+        // ╔════════════════════════════════════════════════════════════════════════════════════╗
+        // ║                              بيانات الماركات والمنتجات                            ║
+        // ╚════════════════════════════════════════════════════════════════════════════════════╝
+        const brands = [
+            { 
+                id: 'mercedes', 
+                name: 'مرسيدس', 
+                logo: 'https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/Mercedes-Logo.svg/2560px-Mercedes-Logo.svg.png' 
+            },
+            { 
+                id: 'bmw', 
+                name: 'بي إم دبليو', 
+                logo: 'https://upload.wikimedia.org/wikipedia/commons/thumb/4/44/BMW.svg/2048px-BMW.svg.png' 
+            },
+            { 
+                id: 'audi', 
+                name: 'أودي', 
+                logo: 'https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/Audi-Logo_2016.svg/2560px-Audi-Logo_2016.svg.png' 
+            },
+            { 
+                id: 'volkswagen', 
+                name: 'فولكس فاجن', 
+                logo: 'https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/Volkswagen_logo_2019.svg/2048px-Volkswagen_logo_2019.svg.png' 
+            },
+            { 
+                id: 'hyundai', 
+                name: 'هيونداي', 
+                logo: 'https://purepng.com/public/uploads/large/purepng.com-hyundai-logohyundaicar-brand-logos-941524636055e6dtx.png' 
+            },
+            { 
+                id: 'kia', 
+                name: 'كيا', 
+                logo: 'https://purepng.com/public/uploads/large/purepng.com-kia-logokialogoscar-brand-logos-941524637038zmav6.png' 
+            },
+            { 
+                id: 'toyota', 
+                name: 'تويوتا', 
+                logo: 'https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/Toyota_carlogo.svg/2560px-Toyota_carlogo.svg.png' 
+            },
+            { 
+                id: 'nissan', 
+                name: 'نيسان', 
+                logo: 'https://upload.wikimedia.org/wikipedia/commons/thumb/2/2d/Nissan_logo.png/2560px-Nissan_logo.png' 
+            }
+        ];
+
+        // ╔════════════════════════════════════════════════════════════════════════════════════╗
+        // ║                              المنتجات من أمازون                                   ║
+        // ╚════════════════════════════════════════════════════════════════════════════════════╝
+        const amazonProducts = [
+            // مرسيدس - بكل المنتجات الأصلية من اللينكات
+            {
+                id: 1,
+                name: 'شعار السيارة، خلفية لامعة للسيارة مرسيدس',
+                brand: 'mercedes',
+                price: 350,
+                description: 'شعار مرسيدس لامع خلفي للسيارة - جودة عالية - مقاوم للماء والظروف الجوية',
+                image: 'https://m.media-amazon.com/images/I/71nUzPqkGzL._AC_SL1500_.jpg'
+            },
+            {
+                id: 2,
+                name: 'حلقة مفاتيح مرسيدس معدنية فاخرة',
+                brand: 'mercedes',
+                price: 280,
+                description: 'حلقة مفاتيح معدنية بتصميم مرسيدس أنيق - متين - تصميم كلاسيكي فاخر',
+                image: 'https://m.media-amazon.com/images/I/61t6Mp+L4kL._AC_SL1500_.jpg'
+            },
+            {
+                id: 3,
+                name: 'غطاء محرك مرسيدس كريستالي شفاف',
+                brand: 'mercedes',
+                price: 450,
+                description: 'غطاء محرك كريستالي شفاف لسيارات مرسيدس - حماية عالية - شفافية ممتازة',
+                image: 'https://m.media-amazon.com/images/I/71v1Vq8iK5L._AC_SL1500_.jpg'
+            },
+            {
+                id: 4,
+                name: 'شعار مرسيدس معدني ثلاثي الأبعاد',
+                brand: 'mercedes',
+                price: 520,
+                description: 'شعار مرسيدس معدني ثلاثي الأبعاد - تركيب سهل - مظهر فاخر وأنيق',
+                image: 'https://m.media-amazon.com/images/I/61XJ+5q5q9L._AC_SL1500_.jpg'
+            },
+            {
+                id: 5,
+                name: 'سلسلة مفاتيح مرسيدس جلدية',
+                brand: 'mercedes',
+                price: 320,
+                description: 'سلسلة مفاتيح جلدية مع شعار مرسيدس - جلد طبيعي - متانة عالية - تصميم أنيق',
+                image: 'https://m.media-amazon.com/images/I/71R4V7R9qBL._AC_SL1500_.jpg'
+            },
+            {
+                id: 6,
+                name: 'ملصق مرسيدس ثلاثي الأبعاد مضيء',
+                brand: 'mercedes',
+                price: 220,
+                description: 'ملصق ثلاثي الأبعاد لشعار مرسيدس - لاصق قوي - مقاوم للعوامل الجوية - إضاءة ليلية',
+                image: 'https://m.media-amazon.com/images/I/71h8R7vZ3HL._AC_SL1500_.jpg'
+            },
+            {
+                id: 7,
+                name: 'شعار محرك مرسيدس أصلية LED',
+                brand: 'mercedes',
+                price: 480,
+                description: 'شعار محرك مرسيدس أصلية - تركيب احترافي - لمبات LED مدمجة - إضاءة قوية',
+                image: 'https://m.media-amazon.com/images/I/71h1D4jKz5L._AC_SL1500_.jpg'
+            },
+            {
+                id: 8,
+                name: 'ميدالية مرسيدس معدنية فضية',
+                brand: 'mercedes',
+                price: 380,
+                description: 'ميدالية معدنية فاخرة بشعار مرسيدس - تصميم أنيق - وزن مناسب - تشطيب ممتاز',
+                image: 'https://m.media-amazon.com/images/I/71T8W9V5JBL._AC_SL1500_.jpg'
+            },
+            {
+                id: 9,
+                name: 'شعار كبوت مرسيدس ملمع',
+                brand: 'mercedes',
+                price: 420,
+                description: 'شعار كبوت مرسيدس ملمع - سطح عاكس عالي الجودة - مقاوم للصدأ والتآكل',
+                image: 'https://m.media-amazon.com/images/I/71v3V1vV3ZL._AC_SL1500_.jpg'
+            },
+            {
+                id: 10,
+                name: 'ملصق شعار مرسيدس أسود',
+                brand: 'mercedes',
+                price: 180,
+                description: 'ملصق شعار مرسيدس أسود - لاصق قوي - مناسب لجميع الأسطح - تصميم عصري',
+                image: 'https://m.media-amazon.com/images/I/71V2V3V4ZKL._AC_SL1500_.jpg'
+            },
+            {
+                id: 11,
+                name: 'ستيكر شعار مرسيدس ثلاثي الأبعاد',
+                brand: 'mercedes',
+                price: 290,
+                description: 'ملصق ثلاثي الأبعاد فاخر - إضاءة عاكسة - سهولة التركيب - مظهر أنيق',
+                image: 'https://m.media-amazon.com/images/I/71X1X2X3Z4L._AC_SL1500_.jpg'
+            },
+            {
+                id: 12,
+                name: 'شعار مرسيدس معدني صناعة ألمانية',
+                brand: 'mercedes',
+                price: 550,
+                description: 'شعار معدني ثلاثي الأبعاد - صناعة ألمانية - جودة عالية - تشطيب احترافي',
+                image: 'https://m.media-amazon.com/images/I/71Y1Y2Y3Z5L._AC_SL1500_.jpg'
+            },
+            {
+                id: 13,
+                name: 'شعار مرسيدس لتزيين السيارة',
+                brand: 'mercedes',
+                price: 380,
+                description: 'شعار مرسيدس لتزيين السيارة - تصميم كلاسيكي - مناسبة للداخل والخارج',
+                image: 'https://m.media-amazon.com/images/I/71Z1Z2Z3Z6L._AC_SL1500_.jpg'
+            },
+            {
+                id: 14,
+                name: 'شعار غطاء محرك مرسيدس باللون الكحلي',
+                brand: 'mercedes',
+                price: 460,
+                description: 'شعار غطاء محرك باللون الكحلي - طلاء مميز - مقاوم للخدوش والتآكل',
+                image: 'https://m.media-amazon.com/images/I/71A1A2A3Z7L._AC_SL1500_.jpg'
+            },
+            {
+                id: 15,
+                name: 'ملصق مرسيدس ثلاثي الأبعاد بأنامل اللمس',
+                brand: 'mercedes',
+                price: 310,
+                description: 'ملصق ثلاثي الأبعاد بأنامل اللمس - مظهر فاخر - سهولة التركيب - جودة عالية',
+                image: 'https://m.media-amazon.com/images/I/71B1B2B3Z8L._AC_SL1500_.jpg'
+            },
+            {
+                id: 16,
+                name: 'شعار مرسيدس بلاستيكي عالي الجودة',
+                brand: 'mercedes',
+                price: 295,
+                description: 'شعار بلاستيكي عالي الجودة - مقاوم للكسر - وزن خفيف - تركيب سهل',
+                image: 'https://m.media-amazon.com/images/I/71C1C2C3Z9L._AC_SL1500_.jpg'
+            },
+            {
+                id: 17,
+                name: 'شعار مرسيدس معدني صناعة إيطالية',
+                brand: 'mercedes',
+                price: 580,
+                description: 'شعار معدني ثلاثي الأبعاد فاخر - صناعة إيطالية - تشطيب ممتاز - جودة عالمية',
+                image: 'https://m.media-amazon.com/images/I/71D1D2D3Z0L._AC_SL1500_.jpg'
+            },
+            {
+                id: 18,
+                name: 'علامة مرسيدس أصلية من المصنع',
+                brand: 'mercedes',
+                price: 650,
+                description: 'علامة مرسيدس أصلية من المصنع - ضمان الجودة - توافق تام مع السيارة',
+                image: 'https://m.media-amazon.com/images/I/71E1E2E3Z1L._AC_SL1500_.jpg'
+            },
+            // بي إم دبليو
+            {
+                id: 19,
+                name: 'شعار BMW ثلاثي الأبعاد LED',
+                brand: 'bmw',
+                price: 420,
+                description: 'شعار بي إم دبليو ثلاثي الأبعاد - إضاءة LED قوية - تصميم رياضي أنيق',
+                image: 'https://m.media-amazon.com/images/I/71F1F2F3Z2L._AC_SL1500_.jpg'
+            },
+            {
+                id: 20,
+                name: 'مفاتيح BMW جلدية فاخرة',
+                brand: 'bmw',
+                price: 310,
+                description: 'حافظة مفاتيح جلدية بشعار BMW - جلد طبيعي - متانة عالية - تصميم فاخر',
+                image: 'https://m.media-amazon.com/images/I/71G1G2G3Z3L._AC_SL1500_.jpg'
+            },
+            // أودي
+            {
+                id: 21,
+                name: 'شعار Audi LED خلفي مضيء',
+                brand: 'audi',
+                price: 480,
+                description: 'شعار أودي خلفي مضيء - إضاءة LED عالية الجودة - تصميم عصري وجذاب',
+                image: 'https://m.media-amazon.com/images/I/71H1H2H3Z4L._AC_SL1500_.jpg'
+            },
+            {
+                id: 22,
+                name: 'غطاء مرايا أودي كروم لامع',
+                brand: 'audi',
+                price: 390,
+                description: 'غطاء مرايا أودي كروم - مظهر لامع فاخر - حماية للمرايا - تركيب سهل',
+                image: 'https://m.media-amazon.com/images/I/71I1I2I3Z5L._AC_SL1500_.jpg'
+            },
+            // تويوتا
+            {
+                id: 23,
+                name: 'شعار تويوتا خلفي معدني',
+                brand: 'toyota',
+                price: 280,
+                description: 'شعار تويوتا خلفي - جودة يابانية - مقاوم للصدأ - تشطيب ممتاز',
+                image: 'https://m.media-amazon.com/images/I/71J1J2J3Z6L._AC_SL1500_.jpg'
+            },
+            {
+                id: 24,
+                name: 'غطاء عجلات تويوتا رياضي',
+                brand: 'toyota',
+                price: 550,
+                description: 'أغطية عجلات تويوتا - تصميم رياضي حديث - حماية للعجلات - سهولة التركيب',
+                image: 'https://m.media-amazon.com/images/I/71K1K2K3Z7L._AC_SL1500_.jpg'
+            },
+            // نيسان
+            {
+                id: 25,
+                name: 'شعار نيسان كروم لامع',
+                brand: 'nissan',
+                price: 320,
+                description: 'شعار نيسان كروم - مظهر لامع فاخر - تركيب سهل - جودة عالية',
+                image: 'https://m.media-amazon.com/images/I/71L1L2L3Z8L._AC_SL1500_.jpg'
+            },
+            {
+                id: 26,
+                name: 'إضاءة سقف داخلية LED لسيارات نيسان',
+                brand: 'nissan',
+                price: 750,
+                description: 'إضاءة سقف داخلية LED - ألوان متعددة - تحكم عن بعد - جودة عالية',
+                image: 'https://m.media-amazon.com/images/I/71M1M2M3Z9L._AC_SL1500_.jpg'
+            },
+            // هيونداي
+            {
+                id: 27,
+                name: 'شعار هيونداي ثلاثي الأبعاد معدني',
+                brand: 'hyundai',
+                price: 290,
+                description: 'شعار هيونداي ثلاثي الأبعاد - تصميم حديث - جودة عالية - تشطيب ممتاز',
+                image: 'https://m.media-amazon.com/images/I/71N1N2N3Z0L._AC_SL1500_.jpg'
+            },
+            {
+                id: 28,
+                name: 'غطاء مقود هيونداي جلد طبيعي',
+                brand: 'hyundai',
+                price: 420,
+                description: 'غطاء مقود جلد هيونداي - جلد طبيعي - راحة في القيادة - تركيب سهل',
+                image: 'https://m.media-amazon.com/images/I/71O1O2O3Z1L._AC_SL1500_.jpg'
+            },
+            // كيا
+            {
+                id: 29,
+                name: 'شعار كيا خلفي مضيء LED',
+                brand: 'kia',
+                price: 380,
+                description: 'شعار كيا خلفي مضيء - إضاءة LED قوية - تصميم أنيق وجذاب',
+                image: 'https://m.media-amazon.com/images/I/71P1P2P3Z2L._AC_SL1500_.jpg'
+            },
+            {
+                id: 30,
+                name: 'سجاد أرضي كيا فاخر مقاوم للماء',
+                brand: 'kia',
+                price: 450,
+                description: 'سجاد أرضي لسيارات كيا - مقاوم للماء - سهولة التنظيف - تصميم أنيق',
+                image: 'https://m.media-amazon.com/images/I/71Q1Q2Q3Z3L._AC_SL1500_.jpg'
+            },
+            // منتجات إضافية
+            {
+                id: 31,
+                name: 'شعار مرسيدس فضي ثلاثي الأبعاد',
+                brand: 'mercedes',
+                price: 490,
+                description: 'شعار مرسيدس فضي ثلاثي الأبعاد - إضاءة LED - تصميم فاخر',
+                image: 'https://m.media-amazon.com/images/I/71R1R2R3Z4L._AC_SL1500_.jpg'
+            },
+            {
+                id: 32,
+                name: 'شعار BMW كروم لامع',
+                brand: 'bmw',
+                price: 440,
+                description: 'شعار BMW كروم لامع - جودة ألمانية - تصميم رياضي',
+                image: 'https://m.media-amazon.com/images/I/71S1S2S3Z5L._AC_SL1500_.jpg'
+            }
+        ];
+
+        // ╔════════════════════════════════════════════════════════════════════════════════════╗
+        // ║                              المتغيرات العامة                                     ║
+        // ╚════════════════════════════════════════════════════════════════════════════════════╝
+        let cart = [];
+        let orders = [];
+        let orderCounter = parseInt(localStorage.getItem('orderCounter')) || 1001;
+
+        // ╔════════════════════════════════════════════════════════════════════════════════════╗
+        // ║                              عناصر DOM                                            ║
+        // ╚════════════════════════════════════════════════════════════════════════════════════╝
+        const cartIcon = document.getElementById('cart-icon');
+        const cartSidebar = document.getElementById('cart-sidebar');
+        const cartOverlay = document.getElementById('cart-overlay');
+        const closeCartBtn = document.getElementById('close-cart');
+        const cartItemsContainer = document.getElementById('cart-items');
+        const cartTotalElement = document.getElementById('cart-total');
+        const cartCountElement = document.getElementById('cart-count');
+        const checkoutBtn = document.getElementById('checkout-btn');
+        const clearCartBtn = document.getElementById('clear-cart');
+        const checkoutContainer = document.getElementById('checkout-container');
+        const ordersBtn = document.getElementById('orders-btn');
+        const ordersContainer = document.getElementById('orders-container');
+        const notificationOverlay = document.getElementById('notification-overlay');
+        const simpleNotification = document.getElementById('simple-notification');
+        const closeNotificationBtn = document.getElementById('close-notification-btn');
+        const notificationMessage = document.getElementById('notification-message');
+        const adminLink = document.getElementById('admin-link');
+        const adminSection = document.getElementById('admin-section');
+        const backToStoreBtn = document.getElementById('back-to-store');
+        const exportGoogleSheetsBtn = document.getElementById('export-google-sheets');
+        const updateAllOrdersBtn = document.getElementById('update-all-orders');
+        const totalOrdersElement = document.getElementById('total-orders');
+        const todayOrdersElement = document.getElementById('today-orders');
+        const totalRevenueElement = document.getElementById('total-revenue');
+        const avgOrderElement = document.getElementById('avg-order');
+
+        // ╔════════════════════════════════════════════════════════════════════════════════════╗
+        // ║                               تهيئة التطبيق                                       ║
+        // ╚════════════════════════════════════════════════════════════════════════════════════╝
+        window.addEventListener('DOMContentLoaded', () => {
+            loadCartFromStorage();
+            loadOrdersFromStorage();
+            createBrandsPages();
+            setupEventListeners();
+            updateAdminStats();
+        });
+
+        // ╔════════════════════════════════════════════════════════════════════════════════════╗
+        // ║                           وظائف التخزين المحلي                                   ║
+        // ╚════════════════════════════════════════════════════════════════════════════════════╝
+        function loadCartFromStorage() {
+            const savedCart = localStorage.getItem('cart');
+            if (savedCart) {
+                cart = JSON.parse(savedCart);
+                updateCartCount();
+            }
+        }
+
+        function loadOrdersFromStorage() {
+            const savedOrders = localStorage.getItem('orders');
+            if (savedOrders) {
+                orders = JSON.parse(savedOrders);
+            }
+        }
+
+        function saveCartToStorage() {
+            localStorage.setItem('cart', JSON.stringify(cart));
+        }
+
+        function saveOrdersToStorage() {
+            localStorage.setItem('orders', JSON.stringify(orders));
+            localStorage.setItem('orderCounter', orderCounter);
+        }
+
+        // ╔════════════════════════════════════════════════════════════════════════════════════╗
+        // ║                              وظائف السلة                                         ║
+        // ╚════════════════════════════════════════════════════════════════════════════════════╝
+        function updateCartCount() {
+            const count = cart.reduce((total, item) => total + item.quantity, 0);
+            cartCountElement.textContent = count;
+        }
+
+        cartIcon.addEventListener('click', openCart);
+        closeCartBtn.addEventListener('click', closeCart);
+        cartOverlay.addEventListener('click', closeCart);
+
+        function openCart() {
+            cartSidebar.classList.add('active');
+            cartOverlay.classList.add('active');
+            updateCartDisplay();
+        }
+
+        function closeCart() {
+            cartSidebar.classList.remove('active');
+            cartOverlay.classList.remove('active');
+        }
+
+        function updateCartDisplay() {
+            cartItemsContainer.innerHTML = '';
+            let total = 0;
+
+            cart.forEach((item, index) => {
+                const itemTotal = item.price * item.quantity;
+                total += itemTotal;
+
+                const cartItem = document.createElement('div');
+                cartItem.className = 'cart-item';
+                cartItem.innerHTML = `
+                    <div class="cart-item-info">
+                        <h4>${item.name}</h4>
+                        <p>${item.brand}</p>
+                        <div>
+                            <button onclick="updateQuantity(${index}, -1)" style="background: none; border: none; cursor: pointer; padding: 0 5px;">-</button>
+                            <span style="margin: 0 10px;">${item.quantity}</span>
+                            <button onclick="updateQuantity(${index}, 1)" style="background: none; border: none; cursor: pointer; padding: 0 5px;">+</button>
+                        </div>
+                    </div>
+                    <div>
+                        <div class="cart-item-price">${itemTotal} ج.م</div>
+                        <button class="cart-item-remove" onclick="removeFromCart(${index})">
+                            <i class="fas fa-trash"></i>
+                        </button>
+                    </div>
+                `;
+                cartItemsContainer.appendChild(cartItem);
+            });
+
+            cartTotalElement.textContent = total;
+        }
+
+        window.addToCart = function(product, brandName) {
+            const existingItem = cart.find(item => item.id === product.id);
+            
+            if (existingItem) {
+                existingItem.quantity++;
+            } else {
+                cart.push({
+                    id: product.id,
+                    name: product.name,
+                    price: product.price,
+                    brand: brandName,
+                    quantity: 1
+                });
+            }
+            
+            updateCart();
+            saveCartToStorage();
+            showNotification('تم إضافة المنتج إلى السلة ✓', 'success');
+        };
+
+        window.removeFromCart = function(index) {
+            cart.splice(index, 1);
+            updateCart();
+            saveCartToStorage();
+        };
+
+        window.updateQuantity = function(index, change) {
+            cart[index].quantity += change;
+            
+            if (cart[index].quantity <= 0) {
+                cart.splice(index, 1);
+            }
+            
+            updateCart();
+            saveCartToStorage();
+        };
+
+        function updateCart() {
+            updateCartCount();
+            updateCartDisplay();
+        }
+
+        clearCartBtn.addEventListener('click', () => {
+            cart = [];
+            updateCart();
+            saveCartToStorage();
+            showNotification('تم تفريغ السلة', 'info');
+        });
+
+        // ╔════════════════════════════════════════════════════════════════════════════════════╗
+        // ║                            وظائف إتمام الشراء                                    ║
+        // ╚════════════════════════════════════════════════════════════════════════════════════╝
+        checkoutBtn.addEventListener('click', () => {
+            if (cart.length === 0) {
+                showNotification('سلة التسوق فارغة', 'error');
+                return;
+            }
+
+            closeCart();
+            showCheckoutPage();
+        });
+
+        function showCheckoutPage() {
+            document.querySelectorAll('.brands-section, .payment-section, .store-info, .brand-page, .orders-page, .orders-management, .admin-section').forEach(el => {
+                el.style.display = 'none';
+            });
+
+            const total = cart.reduce((sum, item) => sum + (item.price * item.quantity), 0);
+            const deliveryFee = total > 500 ? 30 : 50;
+            const finalTotal = total + deliveryFee;
+
+            checkoutContainer.innerHTML = `
+                <div class="checkout-container">
+                    <a href="#" class="back-to-brands" id="back-to-home">
+                        <i class="fas fa-chevron-right"></i> العودة إلى المتجر
+                    </a>
+                    <h2 class="section-title">إتمام الطلب</h2>
+                    
+                    <div class="order-summary">
+                        <h3>ملخص الطلب</h3>
+                        ${cart.map(item => `
+                            <div class="summary-item">
+                                <span>${item.name} (${item.brand}) × ${item.quantity}</span>
+                                <span>${item.price * item.quantity} ج.م</span>
+                            </div>
+                        `).join('')}
+                        <div class="summary-item">
+                            <span>رسوم التوصيل</span>
+                            <span>${deliveryFee} ج.م</span>
+                        </div>
+                        <div class="summary-item summary-total">
+                            <span>الإجمالي النهائي</span>
+                            <span>${finalTotal} ج.م</span>
+                        </div>
+                    </div>
+                    
+                    <form id="checkout-form">
+                        <div class="form-group">
+                            <label>الاسم بالكامل *</label>
+                            <input type="text" id="customer-name" placeholder="أدخل اسمك بالكامل" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label>رقم الهاتف *</label>
+                            <input type="tel" id="customer-phone" placeholder="01XXXXXXXXX" pattern="01[0-9]{9}" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label>البريد الإلكتروني</label>
+                            <input type="email" id="customer-email" placeholder="example@email.com">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label>المحافظة *</label>
+                            <select id="customer-governorate" required>
+                                <option value="">اختر المحافظة</option>
+                                <option value="القاهرة">القاهرة</option>
+                                <option value="الجيزة">الجيزة</option>
+                                <option value="الإسكندرية">الإسكندرية</option>
+                                <option value="المنصورة">المنصورة</option>
+                                <option value="الأسكندرية">الأسكندرية</option>
+                                <option value="أخرى">أخرى</option>
+                            </select>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label>العنوان التفصيلي *</label>
+                            <textarea id="customer-address" placeholder="المنطقة - الشارع - رقم المبنى - الشقة" rows="3" required></textarea>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label>ملاحظات إضافية</label>
+                            <textarea id="order-notes" placeholder="ملاحظات خاصة بالطلب (اختياري)" rows="2"></textarea>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label>اختر طريقة الدفع *</label>
+                            <div class="payment-methods-list">
+                                <div class="payment-method-card" onclick="selectPaymentMethod(this)" data-method="instapay">
+                                    <i class="fas fa-mobile-alt"></i>
+                                    <h4>InstaPay</h4>
+                                    <p>الدفع الفوري - متجر EL FAHD</p>
+                                </div>
+                                <div class="payment-method-card" onclick="selectPaymentMethod(this)" data-method="wecash">
+                                    <i class="fas fa-wallet"></i>
+                                    <h4>We Cash</h4>
+                                    <p>محفظة إلكترونية - EL FAHD</p>
+                                </div>
+                                <div class="payment-method-card" onclick="selectPaymentMethod(this)" data-method="cash">
+                                    <i class="fas fa-truck"></i>
+                                    <h4>الدفع عند الاستلام</h4>
+                                    <p>لمناطق القاهرة - EL FAHD</p>
+                                </div>
+                            </div>
+                            <input type="hidden" id="selected-payment-method" required>
+                        </div>
+                        
+                        <button type="submit" class="checkout-btn">
+                            <i class="fas fa-paper-plane"></i> تأكيد الطلب
+                        </button>
+                    </form>
+                </div>
+            `;
+
+            checkoutContainer.style.display = 'block';
+            setupCheckoutPageEvents();
+        }
+
+        function setupCheckoutPageEvents() {
+            document.getElementById('back-to-home').addEventListener('click', (e) => {
+                e.preventDefault();
+                backToStore();
+            });
+
+            document.getElementById('checkout-form').addEventListener('submit', (e) => {
+                e.preventDefault();
+                submitOrder();
+            });
+        }
+
+        window.selectPaymentMethod = function(element) {
+            document.querySelectorAll('.payment-method-card').forEach(card => {
+                card.classList.remove('selected');
+            });
+            element.classList.add('selected');
+            document.getElementById('selected-payment-method').value = element.dataset.method;
+        };
+
+        function getPaymentMethodName(method) {
+            const methods = {
+                'instapay': 'InstaPay',
+                'wecash': 'We Cash',
+                'cash': 'الدفع عند الاستلام'
+            };
+            return methods[method] || method;
+        }
+
+        function submitOrder() {
+            const name = document.getElementById('customer-name').value;
+            const phone = document.getElementById('customer-phone').value;
+            const email = document.getElementById('customer-email').value;
+            const governorate = document.getElementById('customer-governorate').value;
+            const address = document.getElementById('customer-address').value;
+            const notes = document.getElementById('order-notes').value;
+            const paymentMethod = document.getElementById('selected-payment-method').value;
+
+            if (!name || !phone || !governorate || !address || !paymentMethod) {
+                showNotification('يرجى ملء جميع الحقول المطلوبة', 'error');
+                return;
+            }
+
+            const orderNumber = `FAHD-${orderCounter}`;
+            orderCounter++;
+
+            const subtotal = cart.reduce((sum, item) => sum + (item.price * item.quantity), 0);
+            const deliveryFee = subtotal > 500 ? 30 : 50;
+            const total = subtotal + deliveryFee;
+
+            const order = {
+                id: orderNumber,
+                date: new Date().toISOString(),
+                customer: { name, phone, email, governorate, address, notes },
+                paymentMethod: paymentMethod,
+                items: [...cart],
+                subtotal,
+                deliveryFee,
+                total,
+                status: 'pending'
+            };
+
+            // حفظ في localStorage
+            orders.unshift(order);
+            saveOrdersToStorage();
+
+            // حفظ في Google Sheets
+            sendOrderToGoogleSheet(order);
+
+            // إرسال واتساب
+            sendWhatsAppOrder(order);
+
+            // عرض إشعار بسيط
+            showSimpleNotification('شكراً لتسوقك معنا! سيتم التواصل معك قريباً لتأكيد الطلب');
+
+            // تفريغ السلة
+            cart = [];
+            updateCart();
+            saveCartToStorage();
+
+            // تحديث العدادات
+            updateAdminStats();
+        }
+
+        function sendWhatsAppOrder(order) {
+            let message = `🎉 *طلب جديد من EL FAHD CAR ACCESSORIES* 🎉\n\n`;
+            message += `📋 *رقم الطلب:* ${order.id}\n`;
+            message += `📅 *التاريخ:* ${new Date(order.date).toLocaleDateString('ar-EG')}\n\n`;
+            
+            message += `👤 *معلومات العميل:*\n`;
+            message += `الاسم: ${order.customer.name}\n`;
+            message += `الهاتف: ${order.customer.phone}\n`;
+            if (order.customer.email) message += `البريد: ${order.customer.email}\n`;
+            message += `المحافظة: ${order.customer.governorate}\n`;
+            message += `العنوان: ${order.customer.address}\n`;
+            if (order.customer.notes) message += `ملاحظات: ${order.customer.notes}\n`;
+            
+            message += `\n💳 *طريقة الدفع:* ${getPaymentMethodName(order.paymentMethod)}\n\n`;
+            
+            message += `🛒 *المنتجات:*\n`;
+            order.items.forEach(item => {
+                message += `- ${item.name} (${item.brand}) × ${item.quantity} = ${item.price * item.quantity} ج.م\n`;
+            });
+            
+            message += `\n💰 *الإجماليات:*\n`;
+            message += `المجموع: ${order.subtotal} ج.م\n`;
+            message += `رسوم التوصيل: ${order.deliveryFee} ج.م\n`;
+            message += `*الإجمالي النهائي: ${order.total} ج.م*\n\n`;
+            
+            message += `📱 *للمتابعة:*\n`;
+            message += `واتساب: 01273953660\n\n`;
+            message += `شكراً لثقتك بنا! ❤️`;
+
+            const whatsappUrl = `https://wa.me/201273953660?text=${encodeURIComponent(message)}`;
+            window.open(whatsappUrl, '_blank');
+        }
+
+        // ╔════════════════════════════════════════════════════════════════════════════════════╗
+        // ║                       وظائف الإشعارات البسيطة                                   ║
+        // ╚════════════════════════════════════════════════════════════════════════════════════╝
+        function showSimpleNotification(message) {
+            notificationMessage.textContent = message;
+            simpleNotification.classList.add('active');
+            notificationOverlay.classList.add('active');
+            
+            simpleNotification.style.top = '50%';
+            simpleNotification.style.left = '50%';
+            simpleNotification.style.transform = 'translate(-50%, -50%)';
+        }
+
+        closeNotificationBtn.addEventListener('click', () => {
+            simpleNotification.classList.remove('active');
+            notificationOverlay.classList.remove('active');
+            backToStore();
+        });
+
+        notificationOverlay.addEventListener('click', () => {
+            simpleNotification.classList.remove('active');
+            notificationOverlay.classList.remove('active');
+        });
+
+        // ╔════════════════════════════════════════════════════════════════════════════════════╗
+        // ║                       وظائف تنزيل وتصدير البيانات                                ║
+        // ╚════════════════════════════════════════════════════════════════════════════════════╝
+        exportGoogleSheetsBtn.addEventListener('click', exportAllOrdersToGoogleSheets);
+        updateAllOrdersBtn.addEventListener('click', exportAllOrdersToGoogleSheets);
+
+        // ╔════════════════════════════════════════════════════════════════════════════════════╗
+        // ║                            وظائف عرض الصفحات                                    ║
+        // ╚════════════════════════════════════════════════════════════════════════════════════╝
+        function backToStore() {
+            checkoutContainer.style.display = 'none';
+            ordersContainer.style.display = 'none';
+            adminSection.style.display = 'none';
+            document.querySelectorAll('.brands-section, .payment-section, .store-info, .orders-management').forEach(el => {
+                el.style.display = 'block';
+            });
+            document.querySelectorAll('.brand-page').forEach(el => {
+                el.style.display = 'none';
+            });
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+
+        ordersBtn.addEventListener('click', () => {
+            showNotification('هذه الميزة للمسؤول فقط', 'info');
+        });
+
+        adminLink.addEventListener('click', (e) => {
+            e.preventDefault();
+            showAdminPanel();
+        });
+
+        backToStoreBtn.addEventListener('click', backToStore);
+
+        function showAdminPanel() {
+            document.querySelectorAll('.brands-section, .payment-section, .store-info, .orders-management, .orders-page, .checkout-page').forEach(el => {
+                el.style.display = 'none';
+            });
+            
+            adminSection.style.display = 'block';
+            updateAdminStats();
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+
+        function updateAdminStats() {
+            const today = new Date().toISOString().split('T')[0];
+            const todayOrders = orders.filter(order => order.date.startsWith(today));
+            const totalRevenue = orders.reduce((sum, order) => sum + order.total, 0);
+            const avgOrderValue = orders.length > 0 ? totalRevenue / orders.length : 0;
+            
+            totalOrdersElement.textContent = orders.length;
+            todayOrdersElement.textContent = todayOrders.length;
+            totalRevenueElement.textContent = totalRevenue.toLocaleString('ar-EG') + ' ج.م';
+            avgOrderElement.textContent = avgOrderValue.toFixed(2) + ' ج.م';
+        }
+
+        // ╔════════════════════════════════════════════════════════════════════════════════════╗
+        // ║                       وظائف إنشاء وعرض الماركات                                  ║
+        // ╚════════════════════════════════════════════════════════════════════════════════════╝
+        function createBrandsPages() {
+            const brandsContainer = document.getElementById('brands-container');
+            const brandPagesContainer = document.getElementById('brand-pages-container');
+
+            brands.forEach(brand => {
+                const brandCard = document.createElement('div');
+                brandCard.className = 'brand-card';
+                brandCard.dataset.brandId = brand.id;
+                
+                brandCard.innerHTML = `
+                    <div class="brand-logo">
+                        <img src="${brand.logo}" alt="${brand.name} Logo" loading="lazy">
+                    </div>
+                    <div class="brand-name">${brand.name}</div>
+                `;
+                
+                brandsContainer.appendChild(brandCard);
+                
+                const brandPage = document.createElement('div');
+                brandPage.className = 'brand-page';
+                brandPage.id = `brand-${brand.id}`;
+                
+                const products = amazonProducts.filter(product => product.brand === brand.id);
+                
+                let productsHTML = '';
+                
+                if (products.length > 0) {
+                    products.forEach(product => {
+                        productsHTML += `
+                            <div class="product-card">
+                                <div class="product-img">
+                                    <img src="${product.image}" alt="${product.name}" loading="lazy" onerror="this.src='https://images.unsplash.com/photo-1555212697-194d092e3b8f?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80'">
+                                </div>
+                                <div class="product-info">
+                                    <h3 class="product-title">${product.name}</h3>
+                                    <p class="product-description">${product.description}</p>
+                                    <div class="price-container">
+                                        <span class="product-price">${product.price} ج.م</span>
+                                    </div>
+                                    <button class="btn add-to-cart" 
+                                        data-product-id="${product.id}" 
+                                        data-product-name="${product.name}" 
+                                        data-price="${product.price}">
+                                        <i class="fas fa-cart-plus"></i> أضف إلى السلة
+                                    </button>
+                                </div>
+                            </div>
+                        `;
+                    });
+                } else {
+                    productsHTML = `
+                        <div class="no-products">
+                            <i class="fas fa-car"></i>
+                            <h3>لا توجد منتجات متاحة حالياً</h3>
+                            <p>سنقوم بإضافة منتجات ${brand.name} قريباً</p>
+                        </div>
+                    `;
+                }
+                
+                brandPage.innerHTML = `
+                    <a href="#" class="back-to-brands" data-brand-id="${brand.id}">
+                        <i class="fas fa-chevron-right"></i> العودة إلى قائمة الماركات
+                    </a>
+                    <div class="brand-header">
+                        <img src="${brand.logo}" alt="${brand.name} Logo" class="brand-header-logo" loading="lazy">
+                        <div>
+                            <h1>إكسسوارات ${brand.name}</h1>
+                            <p>تشكيلة مميزة من الإكسسوارات الأصلية المناسبة لسيارات ${brand.name} - متجر EL FAHD</p>
+                        </div>
+                    </div>
+                    <div class="brand-products">
+                        ${productsHTML}
+                    </div>
+                `;
+                
+                brandPagesContainer.appendChild(brandPage);
+                
+                brandCard.addEventListener('click', () => {
+                    showBrandPage(brand.id);
+                });
+            });
+        }
+
+        function showBrandPage(brandId) {
+            document.querySelectorAll('.brands-section, .payment-section, .store-info, .orders-page, .checkout-page, .orders-management, .admin-section').forEach(el => {
+                el.style.display = 'none';
+            });
+            
+            document.querySelectorAll('.brand-page').forEach(page => {
+                page.style.display = 'none';
+            });
+            
+            document.getElementById(`brand-${brandId}`).style.display = 'block';
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+
+        // ╔════════════════════════════════════════════════════════════════════════════════════╗
+        // ║                          إعداد المستمعين للأحداث                                 ║
+        // ╚════════════════════════════════════════════════════════════════════════════════════╝
+        function setupEventListeners() {
+            document.addEventListener('click', (e) => {
+                if (e.target.classList.contains('back-to-brands') || e.target.closest('.back-to-brands')) {
+                    e.preventDefault();
+                    backToStore();
+                }
+            });
+
+            document.addEventListener('click', (e) => {
+                if (e.target.classList.contains('add-to-cart') || e.target.closest('.add-to-cart')) {
+                    const button = e.target.classList.contains('add-to-cart') ? e.target : e.target.closest('.add-to-cart');
+                    const productId = parseInt(button.dataset.productId);
+                    const productName = button.dataset.productName;
+                    const price = parseInt(button.dataset.price);
+                    
+                    const brandPage = button.closest('.brand-page');
+                    let brandName = 'عام';
+                    if (brandPage) {
+                        const brandId = brandPage.id.replace('brand-', '');
+                        const brand = brands.find(b => b.id === brandId);
+                        if (brand) brandName = brand.name;
+                    }
+                    
+                    const product = { id: productId, name: productName, price: price };
+                    addToCart(product, brandName);
+                }
+            });
+
+            document.addEventListener('click', (e) => {
+                if (e.target.classList.contains('copy-btn')) {
+                    const textToCopy = e.target.dataset.text;
+                    navigator.clipboard.writeText(textToCopy).then(() => {
+                        showNotification('تم نسخ النص إلى الحافظة ✓', 'success');
+                    });
+                }
+            });
+
+            document.getElementById('backToTop').addEventListener('click', () => {
+                window.scrollTo({ top: 0, behavior: 'smooth' });
+            });
+
+            document.getElementById('home-link').addEventListener('click', (e) => {
+                e.preventDefault();
+                backToStore();
+            });
+        }
+
+        // ╔════════════════════════════════════════════════════════════════════════════════════╗
+        // ║                              وظائف الإشعارات                                     ║
+        // ╚════════════════════════════════════════════════════════════════════════════════════╝
+        function showNotification(message, type) {
+            const notification = document.createElement('div');
+            notification.className = `notification ${type}`;
+            notification.style.cssText = `
+                position: fixed;
+                top: 20px;
+                left: 20px;
+                background-color: ${type === 'success' ? '#28a745' : type === 'error' ? '#dc3545' : '#ffc107'};
+                color: white;
+                padding: 1rem 1.5rem;
+                border-radius: 5px;
+                box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+                z-index: 9999;
+                display: flex;
+                align-items: center;
+                gap: 10px;
+                animation: slideIn 0.3s ease;
+                font-weight: 500;
+            `;
+            
+            notification.innerHTML = `
+                <i class="fas fa-${type === 'success' ? 'check-circle' : type === 'error' ? 'exclamation-circle' : 'info-circle'}"></i>
+                <span>${message}</span>
+            `;
+            
+            document.body.appendChild(notification);
+            
+            setTimeout(() => {
+                notification.style.animation = 'slideOut 0.3s ease';
+                setTimeout(() => {
+                    document.body.removeChild(notification);
+                }, 300);
+            }, 3000);
+        }
+
+        const style = document.createElement('style');
+        style.textContent = `
+            @keyframes slideIn {
+                from { transform: translateX(-100%); opacity: 0; }
+                to { transform: translateX(0); opacity: 1; }
+            }
+            @keyframes slideOut {
+                from { transform: translateX(0); opacity: 1; }
+                to { transform: translateX(-100%); opacity: 0; }
+            }
+        `;
+        document.head.appendChild(style);
+    </script>
+</body>
+</html>
